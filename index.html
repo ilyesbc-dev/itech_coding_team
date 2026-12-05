@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scientific Club | Coding Team Registration</title>
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Register for the Scientific Club Coding Team: share your skills, interests and project preferences.">
+<link rel="icon" type="image/png" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<div class="shell">
+  <header class="top">
+    <img class="mark" src="assets/img/logo.png" alt="Scientific Club logo">
+    <div class="org">Scientific Club<span>Coding Team</span></div>
+  </header>
+
+  <div class="intro">
+    <h1>Join the Coding Team</h1>
+    <p>This form helps us discover our members’ technical skills, interests, and project preferences so we can build balanced teams and work on exciting projects together.</p>
+    <p>Whether you’re a beginner or an experienced developer, you’re welcome. Please provide accurate information.</p>
+  </div>
+
+  <main>
+    <ol class="stepper" id="stepper" aria-label="Form progress">
+      <li>Personal information</li>
+      <li>Technical skills</li>
+      <li>Project interests</li>
+    </ol>
+
+    <div class="panel">
+      <form id="form" novalidate>
+
+        <!-- STEP 1 -->
+        <fieldset class="step active" data-step="0">
+          <legend class="sr" style="position:absolute;left:-9999px">Personal information</legend>
+          <h2>Personal information</h2>
+          <p class="sub">So we know who you are and how to reach you.</p>
+
+          <div class="field">
+            <label for="fullName">Full name<span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="fullName" name="fullName" autocomplete="name" placeholder="Your full name" required>
+            <p class="err" id="err-fullName" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email address<span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@university.edu" required>
+            <p class="err" id="err-email" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="github">GitHub profile URL<span class="opt">Optional</span></label>
+            <input type="url" id="github" name="github" placeholder="https://github.com/username">
+          </div>
+          <div class="field">
+            <label for="portfolio">Portfolio / LinkedIn URL<span class="opt">Optional</span></label>
+            <input type="url" id="portfolio" name="portfolio" placeholder="https://linkedin.com/in/username">
+          </div>
+          <div class="nav"><button type="button" class="primary" data-next>Continue</button></div>
+        </fieldset>
+
+        <!-- STEP 2 -->
+        <fieldset class="step" data-step="1">
+          <legend class="sr" style="position:absolute;left:-9999px">Technical skills</legend>
+          <h2>Technical skills</h2>
+          <p class="sub">Select everything you have used, even if only on small projects.</p>
+
+          <fieldset class="field">
+            <legend>Which programming languages do you know?</legend>
+            <div class="chips" data-group="languages">
+              <label class="chip"><input type="checkbox" name="languages" value="C / C++"><span>C / C++</span></label>
+              <label class="chip"><input type="checkbox" name="languages" value="Java"><span>Java</span></label>
+              <label class="chip"><input type="checkbox" name="languages" value="Python"><span>Python</span></label>
+              <label class="chip"><input type="checkbox" name="languages" value="JavaScript / TypeScript"><span>JavaScript / TypeScript</span></label>
+              <label class="chip"><input type="checkbox" name="languages" value="PHP"><span>PHP</span></label>
+              <label class="chip"><input type="checkbox" name="languages" value="Dart"><span>Dart</span></label>
+              <label class="chip"><input type="checkbox" name="languages" value="Kotlin"><span>Kotlin</span></label>
+              <label class="chip"><input type="checkbox" name="languages" value="HTML / CSS"><span>HTML / CSS</span></label>
+              <label class="chip"><input type="checkbox" name="languages" value="SQL"><span>SQL</span></label>
+              <label class="chip"><input type="checkbox" name="languages" value="Other" data-other="languagesOther"><span>Other</span></label>
+            </div>
+            <input type="text" class="other-text" id="languagesOther" name="languagesOther" placeholder="Which other languages?" hidden>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>Which frameworks or technologies have you used?</legend>
+            <div class="chips" data-group="frameworks">
+              <label class="chip"><input type="checkbox" name="frameworks" value="React / Next.js"><span>React / Next.js</span></label>
+              <label class="chip"><input type="checkbox" name="frameworks" value="Node.js / Express.js"><span>Node.js / Express.js</span></label>
+              <label class="chip"><input type="checkbox" name="frameworks" value="Laravel"><span>Laravel</span></label>
+              <label class="chip"><input type="checkbox" name="frameworks" value="Django / Flask / FastAPI"><span>Django / Flask / FastAPI</span></label>
+              <label class="chip"><input type="checkbox" name="frameworks" value="Spring Boot"><span>Spring Boot</span></label>
+              <label class="chip"><input type="checkbox" name="frameworks" value="Flutter"><span>Flutter</span></label>
+              <label class="chip"><input type="checkbox" name="frameworks" value="React Native"><span>React Native</span></label>
+              <label class="chip"><input type="checkbox" name="frameworks" value="Tailwind CSS / Bootstrap"><span>Tailwind CSS / Bootstrap</span></label>
+              <label class="chip"><input type="checkbox" name="frameworks" value="TensorFlow / PyTorch"><span>TensorFlow / PyTorch</span></label>
+              <label class="chip"><input type="checkbox" name="frameworks" value="Other" data-other="frameworksOther"><span>Other</span></label>
+            </div>
+            <input type="text" class="other-text" id="frameworksOther" name="frameworksOther" placeholder="Which other frameworks or technologies?" hidden>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>How would you describe your current programming level?</legend>
+            <div class="seg">
+              <label class="chip"><input type="radio" name="level" value="Beginner"><span>Beginner</span></label>
+              <label class="chip"><input type="radio" name="level" value="Intermediate"><span>Intermediate</span></label>
+              <label class="chip"><input type="radio" name="level" value="Advanced"><span>Advanced</span></label>
+            </div>
+          </fieldset>
+
+          <div class="nav">
+            <button type="button" class="ghost" data-back>Back</button>
+            <button type="button" class="primary" data-next>Continue</button>
+          </div>
+        </fieldset>
+
+        <!-- STEP 3 -->
+        <fieldset class="step" data-step="2">
+          <legend class="sr" style="position:absolute;left:-9999px">Project interests</legend>
+          <h2>Project interests</h2>
+          <p class="sub">Tell us what you want to build and the role you’d like to play.</p>
+
+          <fieldset class="field">
+            <legend>Which fields are you interested in working on?</legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="fields" value="Web Development"><span>Web Development</span></label>
+              <label class="chip"><input type="checkbox" name="fields" value="Mobile Development"><span>Mobile Development</span></label>
+              <label class="chip"><input type="checkbox" name="fields" value="Artificial Intelligence / Machine Learning"><span>Artificial Intelligence / Machine Learning</span></label>
+              <label class="chip"><input type="checkbox" name="fields" value="Desktop Applications"><span>Desktop Applications</span></label>
+              <label class="chip"><input type="checkbox" name="fields" value="Cybersecurity"><span>Cybersecurity</span></label>
+              <label class="chip"><input type="checkbox" name="fields" value="Game Development"><span>Game Development</span></label>
+              <label class="chip"><input type="checkbox" name="fields" value="Data Science"><span>Data Science</span></label>
+              <label class="chip"><input type="checkbox" name="fields" value="Automation"><span>Automation</span></label>
+              <label class="chip"><input type="checkbox" name="fields" value="Other" data-other="fieldsOther"><span>Other</span></label>
+            </div>
+            <input type="text" class="other-text" id="fieldsOther" name="fieldsOther" placeholder="Which other fields?" hidden>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>Which role would you prefer in a development team?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="role" value="Frontend Developer"><span>Frontend Developer</span></label>
+              <label class="chip"><input type="radio" name="role" value="Backend Developer"><span>Backend Developer</span></label>
+              <label class="chip"><input type="radio" name="role" value="Full-Stack Developer"><span>Full-Stack Developer</span></label>
+              <label class="chip"><input type="radio" name="role" value="AI / ML Developer"><span>AI / ML Developer</span></label>
+              <label class="chip"><input type="radio" name="role" value="Mobile Developer"><span>Mobile Developer</span></label>
+              <label class="chip"><input type="radio" name="role" value="UI / UX Designer"><span>UI / UX Designer</span></label>
+              <label class="chip"><input type="radio" name="role" value="Open to anything"><span>Open to anything</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="projects">What kind of projects would you like to work on?<span class="opt">Optional</span></label>
+            <textarea id="projects" name="projects" placeholder="For example: a campus app, a data project, a game."></textarea>
+          </div>
+          <div class="field">
+            <label for="idea">Do you have a project idea you’d like to propose?<span class="opt">Optional</span></label>
+            <textarea id="idea" name="idea" placeholder="Share your idea in a few sentences."></textarea>
+          </div>
+
+          <fieldset class="field">
+            <legend>Are you interested in participating in hackathons and programming competitions?</legend>
+            <div class="seg">
+              <label class="chip"><input type="radio" name="hackathons" value="Yes"><span>Yes</span></label>
+              <label class="chip"><input type="radio" name="hackathons" value="No"><span>No</span></label>
+              <label class="chip"><input type="radio" name="hackathons" value="Maybe"><span>Maybe</span></label>
+            </div>
+          </fieldset>
+
+          <p class="err" id="err-submit" role="alert"></p>
+          <div class="nav">
+            <button type="button" class="ghost" data-back>Back</button>
+            <button type="submit" class="primary" id="submitBtn">Submit registration</button>
+          </div>
+        </fieldset>
+      </form>
+
+      <section class="success" id="success" aria-live="polite">
+        <h2>You’re in the Coding Team</h2>
+        <p>Thanks, <span id="thanksName"></span>. We received your registration. We’ll use it to build balanced teams for upcoming projects and hackathons, and we’ll contact you by email.</p>
+        <div class="demo-note" id="demoNote" hidden>Demo mode: responses are not saved yet. Set <code>ENDPOINT</code> in <code>assets/js/config.js</code> to your Apps Script web app URL.</div>
+      </section>
+    </div>
+  </main>
+
+  <aside class="card-wrap" aria-label="Live preview of your member card">
+    <p class="card-label">Your member card, built as you fill in the form</p>
+    <div class="member">
+      <div class="member-in">
+        <div class="m-head">
+          <b>Coding Team</b>
+          <span class="status" id="mStatus"><i></i><span id="mStatusText">Draft</span></span>
+        </div>
+        <div>
+          <div class="m-name empty" id="mName">Your name</div>
+        </div>
+        <div class="m-mail" id="mMail"></div>
+        <div>
+          <div class="m-sec">Level</div>
+          <div class="meter" id="mMeter"><i></i><i></i><i></i></div>
+          <div class="m-level" id="mLevel">Not selected yet</div>
+        </div>
+        <div>
+          <div class="m-sec">Stack</div>
+          <div class="m-chips" id="mStack"><span class="m-none">Nothing selected yet</span></div>
+        </div>
+        <div>
+          <div class="m-sec">Interests</div>
+          <div class="m-chips" id="mInterests"><span class="m-none">Nothing selected yet</span></div>
+        </div>
+        <div class="m-foot" id="mFoot">Preferred role: not selected yet</div>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
